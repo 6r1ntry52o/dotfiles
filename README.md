@@ -7,7 +7,7 @@ Personal dotfiles for WezTerm and Neovim configuration management using GNU Stow
 ### First Time Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/dotfiles
+git clone https://github.com/6r1ntry52o/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 bash install.sh
 ```
